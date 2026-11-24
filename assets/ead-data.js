@@ -1,5 +1,5 @@
 window.EAD_OFERTAS = {
-  "geradoEm": "2026-11-16",
+  "geradoEm": "2026-11-23",
   "turmas": [
     {
       "id": 106005,
@@ -520,9 +520,9 @@ window.EAD_OFERTAS = {
           "fim": "2026-07-17",
           "idDiario": 522751,
           "regulares": 23,
-          "cursando": 0,
-          "aprovados": 22,
-          "reprovados": 1
+          "cursando": 23,
+          "aprovados": 0,
+          "reprovados": 0
         },
         {
           "uc": "Saúde e Segurança no Trabalho",
@@ -615,7 +615,7 @@ window.EAD_OFERTAS = {
           "uc": "Gestão dos Processos de Implementação de Sistemas Automatizados",
           "idDiario": 522734,
           "inicio": "2026-07-01",
-          "fim": "2026-07-20"
+          "fim": "2026-12-08"
         },
         {
           "uc": "Acionamentos Eletroeletrônicos",
@@ -3582,7 +3582,7 @@ window.EAD_OFERTAS = {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 517933,
           "inicio": "2026-10-22",
-          "fim": "2026-11-27"
+          "fim": "2026-12-04"
         },
         {
           "uc": "Prototipagem de Negócios Inovadores",
@@ -4003,9 +4003,9 @@ window.EAD_OFERTAS = {
           "fim": "2026-11-12",
           "idDiario": 518092,
           "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 1
         },
         {
           "uc": "Criatividade e Ideação em Projetos de Inovação",
@@ -4227,9 +4227,9 @@ window.EAD_OFERTAS = {
           "fim": "2026-11-12",
           "idDiario": 518914,
           "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
+          "cursando": 0,
+          "aprovados": 1,
+          "reprovados": 7
         },
         {
           "uc": "Criatividade e Ideação em Projetos de Inovação",
@@ -4238,9 +4238,9 @@ window.EAD_OFERTAS = {
           "fim": "2026-11-19",
           "idDiario": 518905,
           "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 3
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
