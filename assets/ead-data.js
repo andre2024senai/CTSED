@@ -1,5 +1,5 @@
 window.EAD_OFERTAS = {
-  "geradoEm": "2026-11-23",
+  "geradoEm": "2026-12-14",
   "turmas": [
     {
       "id": 106005,
@@ -183,28 +183,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=110373",
       "ucs": [
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-10",
-          "fim": "2026-11-06",
-          "idDiario": 547968,
-          "regulares": 16,
-          "cursando": 0,
-          "aprovados": 16,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 463377,
-          "regulares": 16,
-          "cursando": 16,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Criatividade e Ideação em Projetos de Inovação",
           "cargaHoraria": 16,
           "inicio": null,
@@ -238,6 +216,17 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 16,
+          "cursando": 0,
+          "aprovados": 16,
+          "reprovados": 0
+        },
+        {
           "uc": "Introdução à Tecnologia da Informação e Comunicação",
           "cargaHoraria": 40,
           "inicio": null,
@@ -258,15 +247,20 @@ window.EAD_OFERTAS = {
           "cursando": 0,
           "aprovados": 16,
           "reprovados": 0
+        },
+        {
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 16,
+          "cursando": 2,
+          "aprovados": 14,
+          "reprovados": 0
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 547968,
-          "inicio": "2026-08-10",
-          "fim": "2026-11-06"
-        },
         {
           "uc": "Prototipagem de Negócios Inovadores",
           "idDiario": 463365,
@@ -278,6 +272,12 @@ window.EAD_OFERTAS = {
           "idDiario": 463367,
           "inicio": "2026-10-15",
           "fim": "2026-10-30"
+        },
+        {
+          "uc": "Sistemas Eletrohidráulicos e Eletropneumáticos",
+          "idDiario": 463371,
+          "inicio": "2025-06-26",
+          "fim": "2025-10-20"
         },
         {
           "uc": "Instrumentação e Controle de Processos Industriais ",
@@ -295,13 +295,13 @@ window.EAD_OFERTAS = {
           "uc": "Manutenção de Sistemas Automatizados",
           "idDiario": 463361,
           "inicio": "2026-09-30",
-          "fim": "2026-12-03"
+          "fim": "2026-12-07"
         },
         {
           "uc": "Projetos de Intertravamento de Segurança de Processos Industriais",
           "idDiario": 463357,
           "inicio": "2026-10-13",
-          "fim": "2026-12-07"
+          "fim": "2026-12-04"
         },
         {
           "uc": "Sistemas Lógicos Programáveis",
@@ -332,12 +332,6 @@ window.EAD_OFERTAS = {
           "idDiario": 463358,
           "inicio": "2026-08-06",
           "fim": "2026-12-03"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 463377,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -348,17 +342,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=110374",
       "ucs": [
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 463403,
-          "regulares": 21,
-          "cursando": 21,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Criatividade e Ideação em Projetos de Inovação",
           "cargaHoraria": 16,
@@ -417,6 +400,17 @@ window.EAD_OFERTAS = {
         {
           "uc": "Saúde e Segurança no Trabalho",
           "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 21,
+          "cursando": 0,
+          "aprovados": 21,
+          "reprovados": 0
+        },
+        {
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
           "inicio": null,
           "fim": null,
           "idDiario": null,
@@ -486,12 +480,6 @@ window.EAD_OFERTAS = {
           "idDiario": 463384,
           "inicio": "2026-08-06",
           "fim": "2026-11-16"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 463403,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -503,68 +491,13 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=126659",
       "ucs": [
         {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17",
-          "idDiario": 522750,
-          "regulares": 23,
-          "cursando": 0,
-          "aprovados": 22,
-          "reprovados": 1
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17",
-          "idDiario": 522751,
-          "regulares": 23,
-          "cursando": 23,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17",
-          "idDiario": 522752,
-          "regulares": 23,
-          "cursando": 0,
-          "aprovados": 21,
-          "reprovados": 2
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18",
-          "idDiario": 522743,
-          "regulares": 23,
-          "cursando": 0,
-          "aprovados": 22,
-          "reprovados": 1
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 522749,
-          "regulares": 23,
-          "cursando": 23,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
           "inicio": "2027-02-22",
           "fim": "2027-05-21",
           "idDiario": 522748,
-          "regulares": 23,
-          "cursando": 23,
+          "regulares": 22,
+          "cursando": 22,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -574,19 +507,68 @@ window.EAD_OFERTAS = {
           "inicio": "2027-08-02",
           "fim": "2027-12-08",
           "idDiario": 522747,
-          "regulares": 23,
-          "cursando": 23,
+          "regulares": 22,
+          "cursando": 22,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 22,
+          "cursando": 0,
+          "aprovados": 21,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução a Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 22,
+          "cursando": 0,
+          "aprovados": 21,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 22,
+          "cursando": 0,
+          "aprovados": 19,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 22,
+          "cursando": 0,
+          "aprovados": 22,
+          "reprovados": 0
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 22,
+          "cursando": 0,
+          "aprovados": 20,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 522743,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 522742,
@@ -596,7 +578,7 @@ window.EAD_OFERTAS = {
         {
           "uc": "Prototipagem de Negócios Inovadores",
           "idDiario": 522741,
-          "inicio": "2027-03-16",
+          "inicio": "2027-05-13",
           "fim": "2027-07-15"
         },
         {
@@ -638,8 +620,8 @@ window.EAD_OFERTAS = {
         {
           "uc": "Comissionamento de Sistemas Automatizados",
           "idDiario": 522732,
-          "inicio": "2027-03-16",
-          "fim": "2027-07-15"
+          "inicio": "2027-06-02",
+          "fim": "2027-07-14"
         },
         {
           "uc": "Manutenção de Sistemas Automatizados",
@@ -675,19 +657,19 @@ window.EAD_OFERTAS = {
           "uc": "Sistemas Lógicos Programáveis",
           "idDiario": 522735,
           "inicio": "2027-03-16",
-          "fim": "2027-07-15"
+          "fim": "2027-07-12"
         },
         {
           "uc": "Sistemas de Supervisão e Controle",
           "idDiario": 522733,
-          "inicio": "2027-03-16",
-          "fim": "2027-07-15"
+          "inicio": "2027-05-11",
+          "fim": "2027-07-21"
         },
         {
           "uc": "Projetos de Acionamentos Eletroeletrônicos",
           "idDiario": 522729,
-          "inicio": "2027-03-16",
-          "fim": "2027-07-15"
+          "inicio": "2027-03-17",
+          "fim": "2027-05-26"
         },
         {
           "uc": "Integração de Dispositivos Automatizados",
@@ -702,34 +684,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 522751,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 522747,
           "inicio": "2027-08-02",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 522752,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 522750,
-          "inicio": "2026-04-17",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 522749,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Indústria 4.0",
@@ -747,61 +705,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125152",
       "ucs": [
         {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518901,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 5,
-          "reprovados": 3
-        },
-        {
-          "uc": "Introdução à Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518897,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518900,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518898,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-09-17",
-          "fim": "2027-03-01",
-          "idDiario": 518899,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução à Indústria 4.0",
           "cargaHoraria": 24,
           "inicio": "2027-02-22",
@@ -811,6 +714,61 @@ window.EAD_OFERTAS = {
           "cursando": 8,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 7,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução à Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 6,
+          "reprovados": 2
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 6,
+          "reprovados": 2
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 3
+        },
+        {
+          "uc": "Sustentabilidade nos Processos Industriais",
+          "cargaHoraria": 8,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 7,
+          "reprovados": 1
         }
       ],
       "diarioTurma": [
@@ -917,36 +875,6 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518900,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 518898,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518901,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 518897,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518899,
-          "inicio": "2026-09-17",
-          "fim": "2027-03-01"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518896,
           "inicio": "2027-02-22",
@@ -961,17 +889,6 @@ window.EAD_OFERTAS = {
       "unidade": "Guaramirim - Extensão Schroeder",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125507",
       "ucs": [
-        {
-          "uc": "Introdução ao desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 520169,
-          "regulares": 20,
-          "cursando": 20,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -995,17 +912,6 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2027-08-09",
-          "fim": "2027-12-02",
-          "idDiario": 520165,
-          "regulares": 20,
-          "cursando": 20,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Saúde e Segurança no Trabalho",
           "cargaHoraria": 12,
           "inicio": "2027-08-09",
@@ -1017,8 +923,30 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
+          "idDiario": 520165,
+          "regulares": 20,
+          "cursando": 20,
+          "aprovados": 0,
+          "reprovados": 0
+        },
+        {
           "uc": "Introdução a Tecnologia da Informação e Comunicação",
           "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 20,
+          "cursando": 0,
+          "aprovados": 20,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução ao desenvolvimento de Projetos",
+          "cargaHoraria": 12,
           "inicio": null,
           "fim": null,
           "idDiario": null,
@@ -1046,6 +974,12 @@ window.EAD_OFERTAS = {
           "idDiario": 520157,
           "inicio": "2027-03-03",
           "fim": "2027-07-07"
+        },
+        {
+          "uc": "Fundamentos de Eletroeletrônica Aplicada",
+          "idDiario": 520164,
+          "inicio": "2026-03-25",
+          "fim": "2026-07-06"
         },
         {
           "uc": "Implantação de Sistemas",
@@ -1096,16 +1030,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-21"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 520169,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 520165,
-          "inicio": "2027-08-09",
-          "fim": "2027-12-02"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -1116,28 +1044,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125103",
       "ucs": [
-        {
-          "uc": "Introdução a Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517995,
-          "regulares": 29,
-          "cursando": 0,
-          "aprovados": 28,
-          "reprovados": 1
-        },
-        {
-          "uc": "Introdução ao desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517994,
-          "regulares": 29,
-          "cursando": 29,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -1161,17 +1067,6 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08",
-          "idDiario": 517990,
-          "regulares": 29,
-          "cursando": 29,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Saúde e Segurança no Trabalho",
           "cargaHoraria": 12,
           "inicio": "2027-08-02",
@@ -1181,6 +1076,39 @@ window.EAD_OFERTAS = {
           "cursando": 29,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
+          "idDiario": 517990,
+          "regulares": 29,
+          "cursando": 29,
+          "aprovados": 0,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução a Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 29,
+          "cursando": 0,
+          "aprovados": 28,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 29,
+          "cursando": 0,
+          "aprovados": 25,
+          "reprovados": 4
         }
       ],
       "diarioTurma": [
@@ -1245,12 +1173,6 @@ window.EAD_OFERTAS = {
           "fim": "2026-12-01"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 517995,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 517993,
           "inicio": "2027-02-22",
@@ -1269,16 +1191,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-21"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517994,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 517990,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -1289,39 +1205,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125097",
       "ucs": [
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517842,
-          "regulares": 24,
-          "cursando": 0,
-          "aprovados": 20,
-          "reprovados": 4
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517840,
-          "regulares": 24,
-          "cursando": 24,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517841,
-          "regulares": 24,
-          "cursando": 24,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
@@ -1354,6 +1237,39 @@ window.EAD_OFERTAS = {
           "cursando": 24,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 24,
+          "cursando": 0,
+          "aprovados": 22,
+          "reprovados": 2
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 24,
+          "cursando": 0,
+          "aprovados": 20,
+          "reprovados": 4
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 24,
+          "cursando": 0,
+          "aprovados": 22,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
@@ -1442,34 +1358,16 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 517842,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 517839,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
         },
         {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 517841,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 517838,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517840,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Indústria 4.0",
@@ -1486,28 +1384,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125111",
       "ucs": [
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518162,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 21,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518163,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 20,
-          "reprovados": 1
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -1542,17 +1418,6 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08",
-          "idDiario": 518158,
-          "regulares": 21,
-          "cursando": 21,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução ao Desenvolvimento de Projetos",
           "cargaHoraria": 12,
           "inicio": "2027-08-02",
@@ -1562,6 +1427,39 @@ window.EAD_OFERTAS = {
           "cursando": 21,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
+          "idDiario": 518158,
+          "regulares": 21,
+          "cursando": 21,
+          "aprovados": 0,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 21,
+          "cursando": 0,
+          "aprovados": 21,
+          "reprovados": 0
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 21,
+          "cursando": 0,
+          "aprovados": 20,
+          "reprovados": 1
         }
       ],
       "diarioTurma": [
@@ -1656,22 +1554,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518162,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518161,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518163,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
@@ -1688,8 +1574,8 @@ window.EAD_OFERTAS = {
         {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518158,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -1701,46 +1587,24 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=131141",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 541441,
-          "regulares": 15,
-          "cursando": 15,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 541440,
-          "regulares": 15,
-          "cursando": 15,
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
+          "inicio": "2027-08-02",
+          "fim": "2027-12-17",
+          "idDiario": 541442,
+          "regulares": 14,
+          "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-17",
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
           "idDiario": 541443,
-          "regulares": 15,
-          "cursando": 15,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-17",
-          "idDiario": 541442,
-          "regulares": 15,
-          "cursando": 15,
+          "regulares": 14,
+          "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -1750,8 +1614,8 @@ window.EAD_OFERTAS = {
           "inicio": "2028-02-07",
           "fim": "2028-05-12",
           "idDiario": 541426,
-          "regulares": 15,
-          "cursando": 15,
+          "regulares": 14,
+          "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -1761,8 +1625,8 @@ window.EAD_OFERTAS = {
           "inicio": "2028-02-07",
           "fim": "2028-05-12",
           "idDiario": 541445,
-          "regulares": 15,
-          "cursando": 15,
+          "regulares": 14,
+          "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -1772,10 +1636,32 @@ window.EAD_OFERTAS = {
           "inicio": "2028-02-07",
           "fim": "2028-05-12",
           "idDiario": 541444,
-          "regulares": 15,
-          "cursando": 15,
+          "regulares": 14,
+          "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 1
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 1
         }
       ],
       "diarioTurma": [
@@ -1870,28 +1756,16 @@ window.EAD_OFERTAS = {
           "fim": "2028-05-12"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 541441,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 541442,
           "inicio": "2027-08-02",
           "fim": "2027-12-17"
         },
         {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 541440,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 541443,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-17"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         },
         {
           "uc": "Introdução ao Desenvolvimento de Projetos",
@@ -1915,79 +1789,13 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125106",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518053,
-          "regulares": 19,
-          "cursando": 0,
-          "aprovados": 14,
-          "reprovados": 5
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518054,
-          "regulares": 19,
-          "cursando": 0,
-          "aprovados": 13,
-          "reprovados": 6
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18",
-          "idDiario": 518045,
-          "regulares": 19,
-          "cursando": 0,
-          "aprovados": 15,
-          "reprovados": 4
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518050,
-          "regulares": 19,
-          "cursando": 19,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518051,
-          "regulares": 19,
-          "cursando": 19,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518052,
-          "regulares": 19,
-          "cursando": 19,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Gestão Operacional Integrada",
           "cargaHoraria": 32,
           "inicio": "2027-07-05",
           "fim": "2027-12-08",
           "idDiario": 518030,
-          "regulares": 19,
-          "cursando": 19,
+          "regulares": 17,
+          "cursando": 17,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -1997,24 +1805,84 @@ window.EAD_OFERTAS = {
           "inicio": "2027-07-05",
           "fim": "2027-12-08",
           "idDiario": 518049,
-          "regulares": 19,
-          "cursando": 19,
+          "regulares": 17,
+          "cursando": 17,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 14,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 4
+        },
+        {
+          "uc": "Introdução a Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 14,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 4
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 5
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 5
         }
       ],
       "diarioTurma": [
         {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 518045,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18"
-        },
-        {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 518044,
-          "inicio": "2026-11-27",
-          "fim": "2026-12-04"
+          "inicio": "2026-12-01",
+          "fim": "2026-12-07"
         },
         {
           "uc": "Prototipagem de Negócios Inovadores",
@@ -2119,40 +1987,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518053,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518049,
           "inicio": "2027-07-05",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518054,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 518051,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518052,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "idDiario": 518050,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -2163,39 +2001,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=131139",
       "ucs": [
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 541399,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 541398,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01",
-          "idDiario": 541391,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
@@ -2250,15 +2055,42 @@ window.EAD_OFERTAS = {
           "cursando": 13,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 6,
+          "reprovados": 7
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 10,
+          "reprovados": 3
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 11,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 541391,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 541392,
@@ -2368,22 +2200,10 @@ window.EAD_OFERTAS = {
           "fim": "2028-05-12"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 541399,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 541403,
           "inicio": "2028-02-07",
           "fim": "2028-05-12"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 541398,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
@@ -2413,72 +2233,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125102",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517977,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517978,
-          "regulares": 13,
-          "cursando": 0,
-          "aprovados": 11,
-          "reprovados": 2
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18",
-          "idDiario": 517970,
-          "regulares": 13,
-          "cursando": 0,
-          "aprovados": 11,
-          "reprovados": 2
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517974,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517975,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517976,
-          "regulares": 13,
-          "cursando": 13,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "cargaHoraria": 8,
           "inicio": "2027-07-05",
@@ -2488,15 +2242,75 @@ window.EAD_OFERTAS = {
           "cursando": 13,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 11,
+          "reprovados": 2
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução a Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 0
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 13,
+          "cursando": 0,
+          "aprovados": 11,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 517970,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 517973,
@@ -2525,7 +2339,7 @@ window.EAD_OFERTAS = {
           "uc": "Programação de Drivers para Dispositivos de Automação",
           "idDiario": 517963,
           "inicio": "2026-10-22",
-          "fim": "2026-12-04"
+          "fim": "2026-12-07"
         },
         {
           "uc": "Programação de Sistemas Embarcados",
@@ -2618,40 +2432,10 @@ window.EAD_OFERTAS = {
           "fim": "2026-10-26"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 517977,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 517979,
           "inicio": "2027-07-05",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 517978,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 517975,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517976,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "idDiario": 517974,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -2663,92 +2447,92 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125113",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518201,
-          "regulares": 16,
-          "cursando": 0,
-          "aprovados": 11,
-          "reprovados": 5
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518200,
-          "regulares": 16,
-          "cursando": 16,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Otimização de Processos de Produção Mecânica",
-          "cargaHoraria": 30,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-30",
-          "idDiario": 518192,
-          "regulares": 16,
-          "cursando": 0,
-          "aprovados": 5,
-          "reprovados": 11
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
-          "inicio": "2027-02-22",
-          "fim": "2027-05-21",
+          "inicio": "2027-02-24",
+          "fim": "2027-08-13",
           "idDiario": 518198,
-          "regulares": 16,
-          "cursando": 16,
+          "regulares": 15,
+          "cursando": 15,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Sustentabilidade nos Processos Industriais",
           "cargaHoraria": 8,
-          "inicio": "2027-02-22",
-          "fim": "2027-05-21",
+          "inicio": "2027-02-24",
+          "fim": "2027-08-13",
           "idDiario": 518199,
-          "regulares": 16,
-          "cursando": 16,
+          "regulares": 15,
+          "cursando": 15,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Gerenciamento de Projetos",
           "cargaHoraria": 30,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08",
           "idDiario": 518186,
-          "regulares": 16,
-          "cursando": 16,
+          "regulares": 15,
+          "cursando": 15,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08",
           "idDiario": 518196,
-          "regulares": 16,
-          "cursando": 16,
+          "regulares": 15,
+          "cursando": 15,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Introdução ao Desenvolvimento de Projetos",
           "cargaHoraria": 12,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08",
           "idDiario": 518197,
-          "regulares": 16,
-          "cursando": 16,
+          "regulares": 15,
+          "cursando": 15,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 15,
+          "cursando": 0,
+          "aprovados": 11,
+          "reprovados": 4
+        },
+        {
+          "uc": "Otimização de Processos de Produção Mecânica",
+          "cargaHoraria": 30,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 15,
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 10
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 15,
+          "cursando": 0,
+          "aprovados": 10,
+          "reprovados": 5
         }
       ],
       "diarioTurma": [
@@ -2768,43 +2552,43 @@ window.EAD_OFERTAS = {
           "uc": "Processos de Fabricação Mecânica",
           "idDiario": 518190,
           "inicio": "2026-08-13",
-          "fim": "2027-02-17"
+          "fim": "2027-02-22"
         },
         {
           "uc": "Planejamento e Controle da Manutenção",
           "idDiario": 518187,
-          "inicio": "2027-02-22",
-          "fim": "2027-07-23"
+          "inicio": "2027-03-01",
+          "fim": "2027-05-03"
         },
         {
           "uc": "Desenvolvimento de Sistemas de Automação Mecânica",
           "idDiario": 518189,
           "inicio": "2027-02-24",
-          "fim": "2027-07-21"
+          "fim": "2027-08-13"
         },
         {
           "uc": "Gerenciamento de Projetos",
           "idDiario": 518186,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08"
         },
         {
           "uc": "Projeto de Inovação em Mecânica ",
           "idDiario": 518185,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08"
         },
         {
           "uc": "Planejamento e Controle da Produção",
           "idDiario": 518191,
           "inicio": "2026-08-07",
-          "fim": "2027-02-18"
+          "fim": "2027-02-23"
         },
         {
           "uc": "Manutenção Mecânica Aplicada",
           "idDiario": 518188,
-          "inicio": "2027-05-18",
-          "fim": "2027-07-22"
+          "inicio": "2027-02-25",
+          "fim": "2027-08-12"
         },
         {
           "uc": "Processos Básicos de Fabricação Mecânica",
@@ -2813,45 +2597,27 @@ window.EAD_OFERTAS = {
           "fim": "2026-08-11"
         },
         {
-          "uc": "Otimização de Processos de Produção Mecânica",
-          "idDiario": 518192,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-30"
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518201,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518199,
-          "inicio": "2027-02-22",
-          "fim": "2027-05-21"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518200,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
+          "inicio": "2027-02-24",
+          "fim": "2027-08-13"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 518198,
-          "inicio": "2027-02-22",
-          "fim": "2027-05-21"
+          "inicio": "2027-02-24",
+          "fim": "2027-08-13"
         },
         {
           "uc": "Introdução ao Desenvolvimento de Projetos",
           "idDiario": 518197,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08"
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518196,
-          "inicio": "2027-08-02",
+          "inicio": "2027-08-16",
           "fim": "2027-12-08"
         }
       ]
@@ -2863,39 +2629,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125114",
       "ucs": [
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518218,
-          "regulares": 18,
-          "cursando": 18,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518217,
-          "regulares": 18,
-          "cursando": 18,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Otimização de Processos de Produção Mecânica",
-          "cargaHoraria": 30,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-28",
-          "idDiario": 518209,
-          "regulares": 18,
-          "cursando": 0,
-          "aprovados": 8,
-          "reprovados": 10
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -2932,8 +2665,8 @@ window.EAD_OFERTAS = {
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08",
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
           "idDiario": 518213,
           "regulares": 18,
           "cursando": 18,
@@ -2943,13 +2676,46 @@ window.EAD_OFERTAS = {
         {
           "uc": "Introdução ao Desenvolvimento de Projetos",
           "cargaHoraria": 12,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08",
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
           "idDiario": 518214,
           "regulares": 18,
           "cursando": 18,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 18,
+          "cursando": 0,
+          "aprovados": 14,
+          "reprovados": 4
+        },
+        {
+          "uc": "Otimização de Processos de Produção Mecânica",
+          "cargaHoraria": 30,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 18,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 10
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 18,
+          "cursando": 0,
+          "aprovados": 16,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
@@ -3014,28 +2780,10 @@ window.EAD_OFERTAS = {
           "fim": "2026-07-20"
         },
         {
-          "uc": "Otimização de Processos de Produção Mecânica",
-          "idDiario": 518209,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-28"
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518218,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518216,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518217,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
@@ -3046,14 +2794,14 @@ window.EAD_OFERTAS = {
         {
           "uc": "Introdução ao Desenvolvimento de Projetos",
           "idDiario": 518214,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518213,
-          "inicio": "2027-08-02",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -3064,28 +2812,6 @@ window.EAD_OFERTAS = {
       "unidade": "Guaramirim - Extensão Schroeder",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125505",
       "ucs": [
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 520130,
-          "regulares": 18,
-          "cursando": 0,
-          "aprovados": 6,
-          "reprovados": 12
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 520131,
-          "regulares": 18,
-          "cursando": 0,
-          "aprovados": 3,
-          "reprovados": 15
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -3129,6 +2855,28 @@ window.EAD_OFERTAS = {
           "cursando": 18,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 18,
+          "cursando": 0,
+          "aprovados": 6,
+          "reprovados": 12
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 18,
+          "cursando": 0,
+          "aprovados": 3,
+          "reprovados": 15
         }
       ],
       "diarioTurma": [
@@ -3171,7 +2919,7 @@ window.EAD_OFERTAS = {
         {
           "uc": "Programação da Produção",
           "idDiario": 520124,
-          "inicio": "2027-02-15",
+          "inicio": "2027-02-22",
           "fim": "2027-03-25"
         },
         {
@@ -3199,12 +2947,6 @@ window.EAD_OFERTAS = {
           "fim": "2027-11-29"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 520131,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 520133,
           "inicio": "2027-02-22",
@@ -3223,12 +2965,6 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-21"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 520130,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 520128,
           "inicio": "2027-02-22",
@@ -3244,106 +2980,100 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125099",
       "ucs": [
         {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517894,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 18,
-          "reprovados": 3
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517895,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 18,
-          "reprovados": 3
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517896,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 18,
-          "reprovados": 3
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18",
-          "idDiario": 517878,
-          "regulares": 21,
-          "cursando": 0,
-          "aprovados": 18,
-          "reprovados": 3
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517893,
-          "regulares": 21,
-          "cursando": 21,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
           "inicio": "2027-02-22",
-          "fim": "2027-05-21",
+          "fim": "2027-07-15",
           "idDiario": 517892,
-          "regulares": 21,
-          "cursando": 21,
+          "regulares": 19,
+          "cursando": 19,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Sustentabilidade nos processos industriais",
           "cargaHoraria": 8,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08",
           "idDiario": 517891,
-          "regulares": 21,
-          "cursando": 21,
+          "regulares": 19,
+          "cursando": 19,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 17,
+          "reprovados": 2
+        },
+        {
+          "uc": "Introdução a Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 16,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 15,
+          "reprovados": 4
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 16,
+          "reprovados": 3
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 16,
+          "reprovados": 3
         }
       ],
       "diarioTurma": [
         {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 517878,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18"
-        },
-        {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 517877,
           "inicio": "2027-02-15",
-          "fim": "2027-03-05"
+          "fim": "2027-02-16"
         },
         {
           "uc": "Prototipagem de Negócios Inovadores",
           "idDiario": 517876,
-          "inicio": "2027-02-17",
-          "fim": "2027-07-02"
+          "inicio": "2027-02-22",
+          "fim": "2027-07-01"
         },
         {
           "uc": "Implementação de Negócios Inovadores",
           "idDiario": 517875,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
@@ -3385,61 +3115,61 @@ window.EAD_OFERTAS = {
         {
           "uc": "Análises Instrumentais",
           "idDiario": 517887,
-          "inicio": "2027-02-17",
-          "fim": "2027-07-02"
+          "inicio": "2027-02-23",
+          "fim": "2027-07-06"
         },
         {
           "uc": "Análises Microbiológicas",
           "idDiario": 517889,
           "inicio": "2026-11-12",
-          "fim": "2026-12-08"
+          "fim": "2027-02-17"
         },
         {
           "uc": "Química Analítica",
           "idDiario": 517890,
           "inicio": "2026-08-11",
-          "fim": "2026-12-02"
+          "fim": "2027-02-18"
         },
         {
           "uc": "Tratamento de Águas e Efluentes e Controle de Resíduos",
           "idDiario": 517884,
-          "inicio": "2027-02-17",
-          "fim": "2027-07-02"
+          "inicio": "2027-02-24",
+          "fim": "2027-06-09"
         },
         {
           "uc": "Operações Unitárias Laboratoriais",
           "idDiario": 517882,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
           "uc": "Controle dos Processos Industriais e Laboratoriais",
           "idDiario": 517885,
-          "inicio": "2027-02-17",
-          "fim": "2027-07-02"
+          "inicio": "2027-02-25",
+          "fim": "2027-06-10"
         },
         {
           "uc": "Operação de Processos Industriais",
           "idDiario": 517883,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
           "uc": "Desenvolvimento de Métodos Analíticos, Produtos e Processos",
           "idDiario": 517880,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
           "uc": "Gestão de Equipes de Trabalho",
           "idDiario": 517879,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
           "uc": "Pesquisas e Aplicação de Produtos e Serviços",
           "idDiario": 517881,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
         },
         {
@@ -3451,44 +3181,20 @@ window.EAD_OFERTAS = {
         {
           "uc": "Físico-química Aplicada",
           "idDiario": 517886,
-          "inicio": "2027-02-17",
-          "fim": "2027-07-02"
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 517895,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
+          "inicio": "2027-02-22",
+          "fim": "2027-07-05"
         },
         {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 517891,
-          "inicio": "2027-07-05",
+          "inicio": "2027-08-02",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 517896,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 517894,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517893,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 517892,
           "inicio": "2027-02-22",
-          "fim": "2027-05-21"
+          "fim": "2027-07-15"
         }
       ]
     },
@@ -3499,17 +3205,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125101",
       "ucs": [
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517949,
-          "regulares": 19,
-          "cursando": 19,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
@@ -3553,6 +3248,17 @@ window.EAD_OFERTAS = {
           "cursando": 0,
           "aprovados": 18,
           "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 19,
+          "cursando": 0,
+          "aprovados": 17,
+          "reprovados": 2
         },
         {
           "uc": "Introdução à Tecnologia da Informação e Comunicação",
@@ -3687,12 +3393,6 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517949,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 517948,
           "inicio": "2027-02-22",
@@ -3708,65 +3408,10 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125100",
       "ucs": [
         {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "cargaHoraria": 16,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517922,
-          "regulares": 27,
-          "cursando": 27,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517923,
-          "regulares": 27,
-          "cursando": 27,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 517924,
-          "regulares": 27,
-          "cursando": 0,
-          "aprovados": 25,
-          "reprovados": 2
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18",
-          "idDiario": 517906,
-          "regulares": 27,
-          "cursando": 0,
-          "aprovados": 24,
-          "reprovados": 3
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 517921,
-          "regulares": 27,
-          "cursando": 27,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
           "inicio": "2027-02-22",
-          "fim": "2027-05-21",
+          "fim": "2027-07-02",
           "idDiario": 517920,
           "regulares": 27,
           "cursando": 27,
@@ -3776,32 +3421,81 @@ window.EAD_OFERTAS = {
         {
           "uc": "Sustentabilidade nos processos industriais",
           "cargaHoraria": 8,
-          "inicio": "2027-07-05",
-          "fim": "2027-12-08",
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
           "idDiario": 517919,
           "regulares": 27,
           "cursando": 27,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 27,
+          "cursando": 0,
+          "aprovados": 24,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução a Qualidade e Produtividade",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 27,
+          "cursando": 0,
+          "aprovados": 23,
+          "reprovados": 4
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 27,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 14
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 27,
+          "cursando": 0,
+          "aprovados": 24,
+          "reprovados": 3
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 27,
+          "cursando": 0,
+          "aprovados": 25,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
         {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 517906,
-          "inicio": "2026-05-04",
-          "fim": "2026-06-18"
-        },
-        {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 517905,
           "inicio": "2027-02-15",
-          "fim": "2027-03-05"
+          "fim": "2027-02-18"
         },
         {
           "uc": "Prototipagem de Negócios Inovadores",
           "idDiario": 517904,
-          "inicio": "2027-02-17",
+          "inicio": "2027-02-22",
           "fim": "2027-07-02"
         },
         {
@@ -3849,14 +3543,14 @@ window.EAD_OFERTAS = {
         {
           "uc": "Análises Instrumentais",
           "idDiario": 517915,
-          "inicio": "2027-02-17",
+          "inicio": "2027-02-22",
           "fim": "2027-07-02"
         },
         {
           "uc": "Análises Microbiológicas",
           "idDiario": 517917,
           "inicio": "2026-11-12",
-          "fim": "2026-12-07"
+          "fim": "2027-02-18"
         },
         {
           "uc": "Química Analítica",
@@ -3867,7 +3561,7 @@ window.EAD_OFERTAS = {
         {
           "uc": "Tratamento de Águas e Efluentes e Controle de Resíduos",
           "idDiario": 517912,
-          "inicio": "2027-02-17",
+          "inicio": "2027-02-22",
           "fim": "2027-07-02"
         },
         {
@@ -3879,7 +3573,7 @@ window.EAD_OFERTAS = {
         {
           "uc": "Controle dos Processos Industriais e Laboratoriais",
           "idDiario": 517913,
-          "inicio": "2027-02-17",
+          "inicio": "2027-02-22",
           "fim": "2027-07-02"
         },
         {
@@ -3915,44 +3609,20 @@ window.EAD_OFERTAS = {
         {
           "uc": "Físico-química Aplicada",
           "idDiario": 517914,
-          "inicio": "2027-02-17",
+          "inicio": "2027-02-22",
           "fim": "2027-07-02"
-        },
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 517923,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
         },
         {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 517919,
-          "inicio": "2027-07-05",
-          "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 517924,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução a Qualidade e Produtividade",
-          "idDiario": 517922,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 517921,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 517920,
           "inicio": "2027-02-22",
-          "fim": "2027-05-21"
+          "fim": "2027-07-02"
         }
       ]
     },
@@ -3963,61 +3633,6 @@ window.EAD_OFERTAS = {
       "unidade": "Jaraguá do Sul",
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125108",
       "ucs": [
-        {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-03-30",
-          "fim": "2026-08-28",
-          "idDiario": 518100,
-          "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518098,
-          "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518099,
-          "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
-          "cargaHoraria": 40,
-          "inicio": "2026-08-31",
-          "fim": "2026-11-12",
-          "idDiario": 518092,
-          "regulares": 14,
-          "cursando": 0,
-          "aprovados": 13,
-          "reprovados": 1
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01",
-          "idDiario": 518083,
-          "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
-        },
         {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
@@ -4041,17 +3656,6 @@ window.EAD_OFERTAS = {
           "reprovados": 0
         },
         {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2027-07-05",
-          "fim": "2027-12-08",
-          "idDiario": 518095,
-          "regulares": 14,
-          "cursando": 14,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Sustentabilidade nos processos industriais",
           "cargaHoraria": 8,
           "inicio": "2027-07-05",
@@ -4061,6 +3665,72 @@ window.EAD_OFERTAS = {
           "cursando": 14,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
+          "idDiario": 518095,
+          "regulares": 14,
+          "cursando": 14,
+          "aprovados": 0,
+          "reprovados": 0
+        },
+        {
+          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 1
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 6,
+          "reprovados": 8
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 14,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 2
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 14,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 2
         }
       ],
       "diarioTurma": [
@@ -4069,30 +3739,6 @@ window.EAD_OFERTAS = {
           "idDiario": 518091,
           "inicio": "2027-03-01",
           "fim": "2027-05-20"
-        },
-        {
-          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
-          "idDiario": 518092,
-          "inicio": "2026-08-31",
-          "fim": "2026-11-12"
-        },
-        {
-          "uc": "Rotinas de Segurança e Saúde do Trabalho",
-          "idDiario": 518089,
-          "inicio": "2026-08-31",
-          "fim": "2026-12-08"
-        },
-        {
-          "uc": "Higiene Ocupacional",
-          "idDiario": 518090,
-          "inicio": "2026-05-07",
-          "fim": "2026-08-26"
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 518083,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01"
         },
         {
           "uc": "Coordenação de Programas e Procedimentos de Saúde e Segurança do Trabalho",
@@ -4143,22 +3789,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518100,
-          "inicio": "2026-03-30",
-          "fim": "2026-08-28"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518096,
           "inicio": "2027-07-05",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518099,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
@@ -4167,16 +3801,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-21"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518098,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518095,
-          "inicio": "2027-07-05",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -4188,68 +3816,13 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125153",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518922,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518920,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518921,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
-          "cargaHoraria": 40,
-          "inicio": "2026-08-31",
-          "fim": "2026-11-12",
-          "idDiario": 518914,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 1,
-          "reprovados": 7
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-10-12",
-          "fim": "2026-11-19",
-          "idDiario": 518905,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 5,
-          "reprovados": 3
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
           "inicio": "2027-02-22",
           "fim": "2027-05-21",
           "idDiario": 518919,
-          "regulares": 8,
-          "cursando": 8,
+          "regulares": 6,
+          "cursando": 6,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -4259,19 +3832,19 @@ window.EAD_OFERTAS = {
           "inicio": "2027-03-01",
           "fim": "2027-05-20",
           "idDiario": 518913,
-          "regulares": 8,
-          "cursando": 8,
+          "regulares": 6,
+          "cursando": 6,
           "aprovados": 0,
           "reprovados": 0
         },
         {
           "uc": "Introdução a Indústria 4.0",
           "cargaHoraria": 24,
-          "inicio": "2027-08-30",
-          "fim": "2027-12-08",
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19",
           "idDiario": 518917,
-          "regulares": 8,
-          "cursando": 8,
+          "regulares": 6,
+          "cursando": 6,
           "aprovados": 0,
           "reprovados": 0
         },
@@ -4281,9 +3854,64 @@ window.EAD_OFERTAS = {
           "inicio": "2027-08-30",
           "fim": "2027-12-08",
           "idDiario": 518918,
-          "regulares": 8,
-          "cursando": 8,
+          "regulares": 6,
+          "cursando": 6,
           "aprovados": 0,
+          "reprovados": 0
+        },
+        {
+          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 6,
+          "cursando": 0,
+          "aprovados": 1,
+          "reprovados": 5
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 6,
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 6,
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 6,
+          "cursando": 0,
+          "aprovados": 4,
+          "reprovados": 2
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 6,
+          "cursando": 0,
+          "aprovados": 6,
           "reprovados": 0
         }
       ],
@@ -4307,12 +3935,6 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-20"
         },
         {
-          "uc": "Comunicação e Informação aplicadas à Segurança e Saúde do Trabalho",
-          "idDiario": 518914,
-          "inicio": "2026-08-31",
-          "fim": "2026-11-12"
-        },
-        {
           "uc": "Rotinas de Segurança e Saúde do Trabalho",
           "idDiario": 518911,
           "inicio": "2026-10-06",
@@ -4323,12 +3945,6 @@ window.EAD_OFERTAS = {
           "idDiario": 518912,
           "inicio": "2026-05-06",
           "fim": "2026-09-30"
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 518905,
-          "inicio": "2026-10-12",
-          "fim": "2026-11-19"
         },
         {
           "uc": "Coordenação de Programas e Procedimentos de Saúde e Segurança do Trabalho",
@@ -4379,22 +3995,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518922,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Sustentabilidade nos Processos Industriais",
           "idDiario": 518918,
           "inicio": "2027-08-30",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518921,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         },
         {
           "uc": "Introdução a Qualidade e Produtividade",
@@ -4403,16 +4007,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-05-21"
         },
         {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518920,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
           "uc": "Introdução a Indústria 4.0",
           "idDiario": 518917,
-          "inicio": "2027-08-30",
-          "fim": "2027-12-08"
+          "inicio": "2027-08-23",
+          "fim": "2027-11-19"
         }
       ]
     },
@@ -4424,72 +4022,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125109",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518120,
-          "regulares": 17,
-          "cursando": 0,
-          "aprovados": 13,
-          "reprovados": 4
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518121,
-          "regulares": 17,
-          "cursando": 0,
-          "aprovados": 13,
-          "reprovados": 4
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518117,
-          "regulares": 17,
-          "cursando": 17,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518118,
-          "regulares": 17,
-          "cursando": 17,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518119,
-          "regulares": 17,
-          "cursando": 17,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01",
-          "idDiario": 518115,
-          "regulares": 17,
-          "cursando": 17,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
           "inicio": "2027-02-22",
@@ -4499,15 +4031,75 @@ window.EAD_OFERTAS = {
           "cursando": 17,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 9,
+          "reprovados": 8
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 12,
+          "reprovados": 5
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 14,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 4
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 4
+        },
+        {
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 17,
+          "cursando": 0,
+          "aprovados": 13,
+          "reprovados": 4
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 518115,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 518114,
@@ -4525,24 +4117,6 @@ window.EAD_OFERTAS = {
           "idDiario": 518112,
           "inicio": "2027-07-05",
           "fim": "2027-12-08"
-        },
-        {
-          "uc": "Fundamentos da Confecção do Vestuário",
-          "idDiario": 518111,
-          "inicio": "2026-03-30",
-          "fim": "2026-06-29"
-        },
-        {
-          "uc": "Fundamentos da Moda",
-          "idDiario": 518110,
-          "inicio": "2026-06-02",
-          "fim": "2026-07-10"
-        },
-        {
-          "uc": "Processo de Modelagem Industrial",
-          "idDiario": 518109,
-          "inicio": "2026-04-15",
-          "fim": "2026-07-22"
         },
         {
           "uc": "Processo de Corte Industrial",
@@ -4593,40 +4167,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518120,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 518119,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518121,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 518116,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518118,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "idDiario": 518117,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -4638,72 +4182,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125154",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518942,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 8,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 518943,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 8,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518939,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518940,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 518941,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01",
-          "idDiario": 518937,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
           "inicio": "2027-02-22",
@@ -4713,15 +4191,75 @@ window.EAD_OFERTAS = {
           "cursando": 8,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 7,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 7,
+          "reprovados": 1
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 518937,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 518936,
@@ -4774,7 +4312,7 @@ window.EAD_OFERTAS = {
           "uc": "Planejamento da Produção do Vestuário",
           "idDiario": 518928,
           "inicio": "2026-08-17",
-          "fim": "2027-02-25"
+          "fim": "2026-12-07"
         },
         {
           "uc": "Especificações Técnicas de Produtos e Processos do Vestuário",
@@ -4807,40 +4345,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 518942,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 518941,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 518943,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 518938,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 518940,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "idDiario": 518939,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     },
@@ -4852,72 +4360,6 @@ window.EAD_OFERTAS = {
       "link": "https://sgn.sesisenai.org.br/pages/execucaoEducacao/execucao-educacao.html?idTurma=125506",
       "ucs": [
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "cargaHoraria": 40,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 520153,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 8,
-          "reprovados": 0
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "cargaHoraria": 12,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17",
-          "idDiario": 520154,
-          "regulares": 8,
-          "cursando": 0,
-          "aprovados": 8,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "cargaHoraria": 24,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 520150,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "cargaHoraria": 12,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 520151,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Sustentabilidade nos processos industriais",
-          "cargaHoraria": 8,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20",
-          "idDiario": 520152,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "cargaHoraria": 16,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01",
-          "idDiario": 520148,
-          "regulares": 8,
-          "cursando": 8,
-          "aprovados": 0,
-          "reprovados": 0
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "cargaHoraria": 16,
           "inicio": "2027-02-22",
@@ -4927,15 +4369,75 @@ window.EAD_OFERTAS = {
           "cursando": 8,
           "aprovados": 0,
           "reprovados": 0
+        },
+        {
+          "uc": "Criatividade e Ideação em Projetos de Inovação",
+          "cargaHoraria": 16,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 5,
+          "reprovados": 3
+        },
+        {
+          "uc": "Introdução a Indústria 4.0",
+          "cargaHoraria": 24,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução ao Desenvolvimento de Projetos",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Introdução à Tecnologia da Informação e Comunicação",
+          "cargaHoraria": 40,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Saúde e Segurança no Trabalho",
+          "cargaHoraria": 12,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
+        },
+        {
+          "uc": "Sustentabilidade nos processos industriais",
+          "cargaHoraria": 8,
+          "inicio": null,
+          "fim": null,
+          "idDiario": null,
+          "regulares": 8,
+          "cursando": 0,
+          "aprovados": 8,
+          "reprovados": 0
         }
       ],
       "diarioTurma": [
-        {
-          "uc": "Criatividade e Ideação em Projetos de Inovação",
-          "idDiario": 520148,
-          "inicio": "2026-08-31",
-          "fim": "2026-10-01"
-        },
         {
           "uc": "Modelagem de Projetos de Inovação",
           "idDiario": 520147,
@@ -5021,40 +4523,10 @@ window.EAD_OFERTAS = {
           "fim": "2027-12-08"
         },
         {
-          "uc": "Introdução à Tecnologia da Informação e Comunicação",
-          "idDiario": 520153,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
-          "uc": "Sustentabilidade nos Processos Industriais",
-          "idDiario": 520152,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Saúde e Segurança no Trabalho",
-          "idDiario": 520154,
-          "inicio": "2026-04-13",
-          "fim": "2026-07-17"
-        },
-        {
           "uc": "Introdução a Qualidade e Produtividade",
           "idDiario": 520149,
           "inicio": "2027-02-22",
           "fim": "2027-05-21"
-        },
-        {
-          "uc": "Introdução ao Desenvolvimento de Projetos",
-          "idDiario": 520151,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
-        },
-        {
-          "uc": "Introdução a Indústria 4.0",
-          "idDiario": 520150,
-          "inicio": "2026-08-24",
-          "fim": "2026-11-20"
         }
       ]
     }
